@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="440" viewBox="0 0 640 440">
+<rect width="640" height="440" rx="22" fill="#f1f5fb"/>
+<text x="320" y="112" text-anchor="middle" font-family="system-ui,sans-serif" font-size="24" letter-spacing="4" fill="#466182">TRANSFORMER LAYERS</text>
+<path d="M188 224h48m164 0h48" stroke="#637c9f" stroke-width="5"/>
+<path d="m224 214 12 10-12 10m212-20 12 10-12 10" fill="none" stroke="#637c9f" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<g stroke="#a4b9d5" stroke-width="2"><rect x="30" y="178" width="158" height="92" rx="12" fill="#e0ebf8"/><rect x="242" y="178" width="158" height="92" rx="12" fill="#ccdef4"/><rect x="454" y="178" width="156" height="92" rx="12" fill="#e0ebf8"/></g>
+<g fill="#223d61" text-anchor="middle" font-family="system-ui,sans-serif" font-size="28" font-weight="600"><text x="109" y="234">Read</text><text x="321" y="234">Subtract</text><text x="532" y="234">Write</text></g>
+<text x="320" y="337" text-anchor="middle" font-family="system-ui,sans-serif" font-size="20" fill="#466182">Tracing where each step happens</text>
+</svg>
