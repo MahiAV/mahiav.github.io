@@ -1,9 +1,40 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="640" height="440" viewBox="0 0 640 440">
-<rect width="640" height="440" rx="22" fill="#f1f5fb"/>
-<text x="320" y="112" text-anchor="middle" font-family="system-ui,sans-serif" font-size="24" letter-spacing="4" fill="#466182">TRANSFORMER LAYERS</text>
-<path d="M188 224h48m164 0h48" stroke="#637c9f" stroke-width="5"/>
-<path d="m224 214 12 10-12 10m212-20 12 10-12 10" fill="none" stroke="#637c9f" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
-<g stroke="#a4b9d5" stroke-width="2"><rect x="30" y="178" width="158" height="92" rx="12" fill="#e0ebf8"/><rect x="242" y="178" width="158" height="92" rx="12" fill="#ccdef4"/><rect x="454" y="178" width="156" height="92" rx="12" fill="#e0ebf8"/></g>
-<g fill="#223d61" text-anchor="middle" font-family="system-ui,sans-serif" font-size="28" font-weight="600"><text x="109" y="234">Read</text><text x="321" y="234">Subtract</text><text x="532" y="234">Write</text></g>
-<text x="320" y="337" text-anchor="middle" font-family="system-ui,sans-serif" font-size="20" fill="#466182">Tracing where each step happens</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="440" viewBox="0 0 640 440" role="img" aria-labelledby="title desc">
+  <title id="title">Where does the transformer compute?</title>
+  <desc id="desc">Conceptual comparison: computation can be concentrated in the final layer or spread across layers. Circles, squares, and diamonds denote reading, subtraction, and writing. Positions are illustrative, not measured layer assignments.</desc>
+  <defs>
+    <circle id="read" r="11" fill="#3262a0"/>
+    <rect id="subtract" x="-10" y="-10" width="20" height="20" rx="3" fill="#127065"/>
+    <path id="write" d="M0-12 12 0 0 12-12 0Z" fill="#975412"/>
+  </defs>
+  <rect width="640" height="440" fill="#f3f6fb"/>
+  <g font-family="system-ui, sans-serif">
+    <text x="36" y="52" fill="#345f95" font-size="19" font-weight="650" letter-spacing="2">TRANSFORMER COMPUTATION</text>
+    <text x="36" y="100" fill="#142d54" font-size="38" font-weight="720">Where do the steps happen?</text>
+    <rect x="36" y="130" width="568" height="201" rx="14" fill="#fff" stroke="#cedaea" stroke-width="2"/>
+    <path d="M56 231h528" stroke="#dce5ef" stroke-width="2"/>
+    <g fill="#142d54" font-size="24" font-weight="650">
+      <text x="58" y="174">Concentrated</text>
+      <text x="58" y="272">Distributed</text>
+    </g>
+    <g fill="#485f7c" font-size="20">
+      <text x="58" y="203">In the final layer</text>
+      <text x="58" y="301">Across layers</text>
+    </g>
+    <g fill="none" stroke="#9caec6" stroke-width="2.5">
+      <path d="M263 181h308m-8-7 8 7-8 7M263 280h308m-8-7 8 7-8 7"/>
+    </g>
+    <g fill="#fff" stroke="#c5d2e3" stroke-width="2">
+      <rect x="265" y="158" width="52" height="46" rx="8"/><rect x="329" y="158" width="52" height="46" rx="8"/><rect x="393" y="158" width="52" height="46" rx="8"/>
+      <rect x="265" y="257" width="52" height="46" rx="8"/><rect x="329" y="257" width="52" height="46" rx="8"/><rect x="393" y="257" width="52" height="46" rx="8"/><rect x="457" y="257" width="96" height="46" rx="8"/>
+    </g>
+    <rect x="457" y="158" width="96" height="46" rx="8" fill="#edf3fb" stroke="#7899c3" stroke-width="2"/>
+    <use href="#read" x="473" y="181"/><use href="#subtract" x="505" y="181"/><use href="#write" x="537" y="181"/>
+    <use href="#read" x="291" y="280"/><use href="#subtract" x="419" y="280"/><use href="#write" x="505" y="280"/>
+    <g fill="#142d54" font-size="22" font-weight="600">
+      <use href="#read" x="132" y="367"/><text x="151" y="375">Read</text>
+      <use href="#subtract" x="270" y="367"/><text x="289" y="375">Subtract</text>
+      <use href="#write" x="451" y="367"/><text x="470" y="375">Write</text>
+    </g>
+    <text x="320" y="412" text-anchor="middle" fill="#485f7c" font-size="17">Conceptual illustration</text>
+  </g>
 </svg>
